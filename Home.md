@@ -15,6 +15,3 @@ flutter, spring, mySQL
 
 # 회의록
 [[회의록]]
-
-# 오류
-[[오류]]
